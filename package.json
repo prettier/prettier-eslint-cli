@@ -61,7 +61,7 @@
     "indent-string": "^5.0.0",
     "loglevel": "^1.9.2",
     "loglevel-colored-level-prefix": "^1.0.0",
-    "minimatch": "^10.2.5",
+    "minimatch": "^11.0.0",
     "yargs": "^18.0.0"
   },
   "devDependencies": {
